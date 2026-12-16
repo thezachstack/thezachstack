@@ -8,4 +8,4 @@
 - 👯 I'm interested in collaborating on open-source projects involving network automation, infrastructure engineering, and systems integration.
 - 💬 Ask me about government contracting, enterprise networking, voice infrastructure, systems administration, or building a home lab.
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/zacharysales)
-- ⚡ Fun fact: I'm a U.S. Marine Corps veteran and the founder of Military Skate, a skateboarding community dedicated to active-duty military personnel and veterans. [Instagram](https://instagram.com/officialmilitaryskate)
+- ⚡ Fun fact: I'm a U.S. Marine Corps veteran and the founder of Military Skate, a skateboarding community dedicated to active-duty military personnel and veterans. [Instagram](https://instagram.com/militaryskate)
